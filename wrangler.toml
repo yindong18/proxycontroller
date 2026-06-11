@@ -1,0 +1,19 @@
+name = "proxycontroller"
+main = "src/index.js"
+compatibility_date = "2026-06-03"
+
+# 告诉 Cloudflare 这是一个普通的 Worker
+workers_dev = true
+
+# 声明代码中用到的环境变量（用户在部署页面或稍后可以修改）
+[vars]
+WEB_USER = "lx15641300"
+WEB_PASS = "M^FUxuKRs#N8Uz"
+PROXY_USER = "lx15641300"
+PROXY_PASS = "gUi!Bq*zkk4Q$1"
+
+# 声明 D1 数据库绑定
+[[d1_databases]]
+binding = "DB"
+database_name = "proxy_db"
+database_id = "3602bdc5-0fc7-4d31-b62b-72a1f6e4218d" # 留空，一键部署向导或后续配置会引导用户绑定他们自己的 D1 数据库
